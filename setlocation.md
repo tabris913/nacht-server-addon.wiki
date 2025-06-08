@@ -1,4 +1,5 @@
-Since 0.1.0.
+Since 0.1.0.  
+Obsoleted in 0.3.0.
 
 権限レベル: GameDirectors
 
