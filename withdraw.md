@@ -4,6 +4,6 @@ Since 0.4.0.
 
 おくられてきたポイントを受け取る。NPC Only。
 
-#### Example
+### Example
 
 `/nacht:withdraw`
