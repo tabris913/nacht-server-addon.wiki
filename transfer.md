@@ -1,10 +1,15 @@
 Since 0.4.0.
 
-権限レベル: GameDirectors
+権限レベル: GameDirectors.
 
-別プレイヤーにポイントを送る。
+別プレイヤーにポイントを送るためのダイアログを開くコマンド。
 
-| Parameter | Required | Type | Description      |
-| --------- | :------: | ---- | ---------------- |
-| remittee  |    ◯    | PlayerSelector | 送金先  |
-| amount    |    ◯    | Integer | 送るポイント数  |
+| Parameter | Required | Type | Description |
+| --------- | :------: | ---- | ----------- |
+| なし      |
+
+### Examples
+
+```
+/nacht:transfer
+```
