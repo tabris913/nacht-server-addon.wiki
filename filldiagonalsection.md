@@ -11,7 +11,7 @@ Since 1.0.0.
 | Direction         |    ◯     | Enum      | west, east, north, south, north_west, north_east, south_west, south_east |
 | VerticalDirection |    ◯     | Enum      | up, down                                                                 |
 | block             |    ◯     | BlockType | 設置するブロック                                                         |
-| width             |    ◯     | 幅Integer |                                                                          |
+| width             |    ◯     | Integer   | 幅                                                                       |
 | ExpandMode        |          | Enum      | expand, shrink                                                           |
 | blockStates       |          | String    | 設置するブロックの状態                                                   |
 
